@@ -38,6 +38,10 @@ Exit codes: 0 ok, the command's own code on failure, 124 timeout, 127 command no
 - Notifications from cron may need a logged-in session. Test once.
 - The log keeps the command name only, not its arguments.
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. More free tools are on [my site](https://umerdarazkha-debug.github.io/#tools).
+
 ## License
 
 MIT
